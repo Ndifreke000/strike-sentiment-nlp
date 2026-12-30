@@ -1,0 +1,9 @@
+__pycache__/
+.pytest_cache/
+.venv/
+.ipynb_checkpoints/
+
+# Tweets and results stay on your computer
+*.csv
+!examples/invented_sentences.csv
+results*.json
