@@ -1,4 +1,4 @@
-# Strike Voices: what 10,000 tweets said about the ASUU strike
+# Strike Sentiment NLP: 10,000 tweets about the ASUU strike
 
 ASUU is the union of university lecturers in Nigeria. It was on strike in 2022, and students, parents and lecturers argued about it on Twitter. This project takes 10,000 of those tweets, gives each one a mood label, groups them into five topics and trains a model to repeat the labels.
 
@@ -48,8 +48,8 @@ The notebook also tried AFINN and a ready-made DistilBERT model. Neither was use
 You need Python 3.10 or newer. The first run downloads three small NLTK word lists.
 
 ```
-git clone https://github.com/Ndifreke000/strike-voices.git
-cd strike-voices
+git clone https://github.com/Ndifreke000/strike-sentiment-nlp.git
+cd strike-sentiment-nlp
 python3 -m venv .venv
 .venv/bin/pip install -r requirements.txt
 .venv/bin/python sentiment.py examples/invented_sentences.csv --human-column Label --topics 2
